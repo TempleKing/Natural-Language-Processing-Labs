@@ -1,6 +1,6 @@
 # Natural Language Processing Labs
 
-This repository collects five Natural Language Processing notebooks from **COMP5423 at The Hong Kong Polytechnic University (PolyU)**. The labs cover language model fundamentals, attention and prompting, lexical and neural retrieval, retrieval-augmented generation, and contrastive fine-tuning.
+This repository collects five Natural Language Processing notebooks. The labs cover language model fundamentals, attention and prompting, lexical and neural retrieval, retrieval-augmented generation, and contrastive fine-tuning.
 
 ## 📂 Project Structure
 
@@ -49,13 +49,4 @@ The notebook preserves the [BEIR-hosted download](https://public.ukp.informatik.
 
 Please cite Vera Boteva, Demian Gholipour, Artem Sokolov and Stefan Riezler, **A Full-Text Learning to Rank Dataset for Medical Information Retrieval**, ECIR 2016.
 
-## Coursework, Privacy And Validation
-
-These are private study copies of coursework, retaining course context, supplied instructions, references and original implementation logic. No open-source license is asserted over course templates or third-party materials. Course publication permissions and academic-integrity restrictions have not been established; keep the repository private pending review.
-
-Notebook filenames and titles are unified by topic. Student identity fields, execution outputs, execution counts and environment-specific metadata were removed. Original source files were left untouched. Written analyses retain historical observations from the supplied work; their outputs are no longer embedded, and the results have not been independently reproduced. Some original exercise placeholders and TODO comments remain.
-
-Validation covers JSON structure, cell counts, preserved code sources, relative README links, identity/credential/path checks and unchanged original file hashes. No model inference, API request or training was run. Package compatibility and runtime reproducibility remain unverified.
-
 ---
-*Created for coursework. Structure inspired by [Computer Vision Labs](https://github.com/TempleKing/Computer-Vision-Labs); the reference repository was not modified.*
