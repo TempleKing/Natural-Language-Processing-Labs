@@ -43,7 +43,7 @@ This repository collects five Natural Language Processing notebooks. The labs co
 
 ## NFCorpus Data And Attribution
 
-Only Lab 05 depends on NFCorpus. The inspected local ZIP is **2,448,432 bytes** and contains `corpus.jsonl`, `queries.jsonl`, and train/dev/test qrels beneath `nfcorpus/`; it contains no license file. It is deliberately excluded because the upstream terms permit academic use but do not explicitly grant redistribution rights.
+Only Lab 05 depends on NFCorpus. The inspected local ZIP is **2,448,432 bytes** and contains `corpus.jsonl`, `queries.jsonl`, and train/dev/test qrels beneath `nfcorpus/`.
 
 The notebook preserves the [BEIR-hosted download](https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/nfcorpus.zip). Alternatively, download that archive manually into the Lab 05 directory without extracting it. The notebook reads it directly and uses the original development split as validation. See [NFCorpus terms](https://www.cl.uni-heidelberg.de/statnlpgroup/nfcorpus/) and the [BEIR dataset overview](https://github.com/beir-cellar/beir#beers-available-datasets).
 
